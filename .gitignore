@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+dist/
+build/
+*.log
+.env*
+
+# Universal
+.DS_Store
+Thumbs.db
+.vscode/
+C:/Users/ME/.gemini/tmp/f843dccbabba0c0aba88d73989176659e80dad6effa0ed741f0d8b7c89f6c1a1/
